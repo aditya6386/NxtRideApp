@@ -1,0 +1,46 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-login-app-60ece",
+          "appId": "1:809127287709:android:5290c166abaef3da2d2d74",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "flutter-login-app-60ece",
+          "appId": "1:809127287709:ios:fd5c891b258c7b2e2d2d74",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "flutter-login-app-60ece",
+          "appId": "1:809127287709:ios:fd5c891b258c7b2e2d2d74",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "flutter-login-app-60ece",
+          "configurations": {
+            "android": "1:809127287709:android:5290c166abaef3da2d2d74",
+            "ios": "1:809127287709:ios:fd5c891b258c7b2e2d2d74",
+            "macos": "1:809127287709:ios:fd5c891b258c7b2e2d2d74",
+            "web": "1:809127287709:web:0b11b6419f34a76f2d2d74",
+            "windows": "1:809127287709:web:f88ac400232eb0032d2d74"
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
+}

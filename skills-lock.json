@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "flutter-theming-apps": {
+      "source": "flutter/skills",
+      "sourceType": "github",
+      "computedHash": "df83d4bcd1e98b684eff8fc6ed30c40f6165a377e9733f42a42e496da58bacd4"
+    }
+  }
+}

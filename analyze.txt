@@ -1,0 +1,52 @@
+Resolving dependencies...
+Downloading packages...
+  async 2.13.0 (2.13.1 available)
+  characters 1.4.0 (1.4.1 available)
+  cupertino_icons 1.0.8 (1.0.9 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.2 available)
+  mgrs_dart 2.0.0 (3.0.0 available)
+  package_info_plus 9.0.0 (9.0.1 available)
+  path_provider_android 2.2.22 (2.2.23 available)
+  proj4dart 2.1.0 (3.0.0 available)
+  test_api 0.7.7 (0.7.11 available)
+  unicode 0.3.1 (1.1.9 available)
+  vector_graphics 1.1.20 (1.1.21 available)
+  vector_math 2.2.0 (2.3.0 available)
+  win32 5.15.0 (6.0.0 available)
+Got dependencies!
+15 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing nxtride...                                            
+
+  error • Target of URI doesn't exist: 'user_model.dart' • lib/domain/repositories/user_repository.dart:1:8 • uri_does_not_exist
+  error • Undefined class 'UserModel' • lib/domain/repositories/user_repository.dart:4:27 • undefined_class
+  error • The name 'UserModel' isn't a type, so it can't be used as a type argument • lib/domain/repositories/user_repository.dart:5:10 • non_type_as_type_argument
+  error • Undefined class 'UserModel' • lib/domain/repositories/user_repository.dart:6:27 • undefined_class
+   info • Don't invoke 'print' in production code • lib/features/auth/presentation/forget_password_otp_verification_screen.dart:116:21 • avoid_print
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/features/auth/presentation/profile_screen.dart:329:35 • use_build_context_synchronously
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/profile_screen.dart:332:63 • unnecessary_underscores
+warning • Unused import: 'profile_screen.dart' • lib/features/auth/presentation/set_new_password.dart:2:8 • unused_import
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/set_new_password.dart:220:55 • unnecessary_underscores
+   info • Don't invoke 'print' in production code • lib/features/auth/presentation/signup_screen.dart:134:21 • avoid_print
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/features/auth/presentation/signup_screen.dart:157:19 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/features/auth/presentation/verify_otp_screen.dart:162:21 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/available_cars_screen.dart:97:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/car_details_screen.dart:166:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/car_details_screen.dart:231:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/car_details_screen.dart:267:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/car_list_screen.dart:95:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/home_screen.dart:216:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/home_screen.dart:219:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/home_screen.dart:261:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/select_transport_screen.dart:123:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/select_transport_screen.dart:132:55 • deprecated_member_use
+warning • The value of the field '_activeColor' isn't used • lib/features/home/presentation/widgets/bottom_nav_bar.dart:14:22 • unused_field
+warning • The value of the field '_inactiveColor' isn't used • lib/features/home/presentation/widgets/bottom_nav_bar.dart:15:22 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/bottom_nav_bar.dart:146:54 • deprecated_member_use
+warning • The value of the field '_bgGrey' isn't used • lib/features/home/presentation/widgets/location_search_bottom_sheet.dart:50:16 • unused_field
+   info • Unnecessary use of multiple underscores • lib/features/home/presentation/widgets/location_search_bottom_sheet.dart:271:31 • unnecessary_underscores
+warning • The value of the field '_textDark' isn't used • lib/features/home/presentation/widgets/location_search_bottom_sheet.dart:346:16 • unused_field
+warning • The value of the field '_blue' isn't used • lib/features/home/presentation/widgets/location_search_bottom_sheet.dart:439:16 • unused_field
+
